@@ -44,7 +44,7 @@ A boolean property that indicates whether the **BuildDocumentation** target can 
 ##### $(BuildPackage)
 A boolean property that causes a NuGet package to be built as part of the project's output.
 * Building a NuGet package requires [NuGet Package Restore](http://docs.nuget.org/docs/reference/package-restore) to be enabled on the solution in _Visual Studio 2013_ only. In Visual Studio 2015, White Tie automatically downloads NuGet.exe before building the package.
-* A _.nuspec_ file is generated automatically from the properties listed below. NuGet [replacement tokens](http://docs.nuget.org/docs/reference/nuspec-reference/#Replacement_Tokens) are used as some of the default values. White Tie derives these tokens from attributes in the output assembly.
+* A _.nuspec_ file is generated automatically from the [properties listed below](#nuspec-properties). NuGet [replacement tokens](http://docs.nuget.org/docs/reference/nuspec-reference/#Replacement_Tokens) are used as some of the default values. White Tie derives these tokens from attributes in the output assembly.
 * This property is automatically set to **True** when the **Configuration** property equals **Release**.
 
 ##### $(PackageReferencedProjects)
