@@ -70,7 +70,7 @@ A boolean property that indicates whether the NuGet package will include *Conten
 * The default value is **False**.
 
 ## NuSpec Properties
-The following properties are used to generate a [.nuspec file](http://docs.nuget.org/docs/reference/nuspec-reference\) when [**$(BuildPackage)**](#buildpackage) equals **True**.
+The following properties are used to generate a [.nuspec file](http://docs.nuget.org/docs/reference/nuspec-reference) when [**$(BuildPackage)**](#buildpackage) equals **True**.
 
 <table>
 <tr><th>Property</th><th>Default Value</th></tr>
@@ -97,11 +97,11 @@ The following properties are used to generate documentation when [**$(BuildDocum
 
 <table>
 <tr><th>Property</th><th>Description</th><th>Default Value</th></tr>
-<tr><td>$(DocumentationProjectName)</td><td>Name of project.</td><td>Value of **AssemblyTitleAttribute**</td></tr>
-<tr><td>$(DocumentationProductName)</td><td>Name of product.</td><td>Value of **AssemblyProductAttribute**</td></tr>
-<tr><td>$(DocumentationCompanyName)</td><td>Name of company.</td><td>Value of **AssemblyCompanyAttribute**</td></tr>
-<tr><td>$(DocumentationCopyright)</td><td>Copyright string.</td><td>Value of **AssemblyCopyrightAttribute**</td></tr>
-<tr><td>$(DocumentationVersion)</td><td>Product version.</td><td>Value of **AssemblyVersionAttribute**</td></tr>
+<tr><td>$(DocumentationProjectName)</td><td>Name of project.</td><td>Value of <strong>AssemblyTitleAttribute</strong></td></tr>
+<tr><td>$(DocumentationProductName)</td><td>Name of product.</td><td>Value of <strong>AssemblyProductAttribute</strong></td></tr>
+<tr><td>$(DocumentationCompanyName)</td><td>Name of company.</td><td>Value of <strong>AssemblyCompanyAttribute</strong></td></tr>
+<tr><td>$(DocumentationCopyright)</td><td>Copyright string.</td><td>Value of <strong>AssemblyCopyrightAttribute</strong></td></tr>
+<tr><td>$(DocumentationVersion)</td><td>Product version.</td><td>Value of <strong>AssemblyVersionAttribute</strong></td></tr>
 <tr><td>$(DocumentationProjectSummary)</td><td>Project summary string.</td><td></td></tr>
 <tr><td>$(DocumentationRootTopicEnabled)</td><td>Generates a topic container.</td><td>True</td></tr>
 <tr><td>$(DocumentationRootTopicTitle)</td><td>Title of the root container.</td><td>Namespaces</td></tr>
