@@ -79,8 +79,8 @@ _Example:_
 
 ##### @(DocumentationSource)
 Additional managed assemblies and documentation files to be included in the reference documentation.
-* Project output is included by default, so there's no need to add it to **@(DocumentationSource)**.
-* Project references are included by default, so there's no need to add them to **@(DocumentationSource)**.
+* Project output is included by default, so there's no need to add it yourself.
+* Project references are included by default, so there's no need to add them yourself.
 
 _Example:_
 
@@ -88,7 +88,7 @@ _Example:_
 
 ##### @(DocumentationReference)
 Additional managed assembly references.
-* Assembly references are included by default, so there's no need to add them to **@(DocumentationReference)**.
+* Assembly references are included by default, so there's no need to add them yourself.
 
 _Example:_
 
@@ -96,7 +96,7 @@ _Example:_
 
 ##### @(DocumentationFrameworkReference)
 Additional named references, typically found in the GAC.
-* Framework references are included by default, so there's no need to add them to **@(DocumentationFrameworkReference)**.
+* Framework references are included by default, so there's no need to add them yourself.
 
 _Example:_
 
